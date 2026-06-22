@@ -1,0 +1,27 @@
+#index:
+#    path: /
+#    controller: App\Controller\DefaultController::index
+api_tokens_get:
+    path: /api/tokens
+    controller: App\Controller\TokenController::index
+    methods: [GET]
+
+api_tokens_post:
+    path: /api/tokens
+    controller: App\Controller\TokenController::store
+    methods: [POST]
+
+api_tokens_show:
+    path: /api/tokens/{id}
+    controller: App\Controller\TokenController::show
+    methods: [GET]
+
+api_tokens_patch:
+    path: /api/tokens/{id}
+    controller: App\Controller\TokenController::update
+    methods: [PATCH]
+
+api_tokens_delete:
+    path: /api/tokens/{id}
+    controller: App\Controller\TokenController::destroy
+    methods: [DELETE]
